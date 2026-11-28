@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>STRIX — Joias, relógios e acessórios</title>
+  <meta
+    name="description"
+    content="Joias, relógios e acessórios que traduzem personalidade em cada detalhe. Conheça o universo STRIX."
+  >
+  <meta name="theme-color" content="#171a1b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="STRIX — Sua essência, em cada detalhe">
+  <meta
+    property="og:description"
+    content="Joias, relógios e acessórios que traduzem personalidade em cada detalhe."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- Símbolos reutilizáveis da identidade -->
+  <svg class="svg-definitions" aria-hidden="true">
+    <defs>
+      <symbol id="strix-wordmark" viewBox="0 0 220 48">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="square"
+          stroke-linejoin="round"
+        >
+          <path d="M27 6C21 1 7 2 3 10C-2 20 26 19 26 31C26 42 8 44 1 37"/>
+          <path d="M42 6H75M58.5 6V41"/>
+          <path d="M91 41V6H106C121 6 121 23 106 23H91M105 23L123 41"/>
+          <path d="M137 6V41M143 6V41M133 6H147M133 41H147"/>
+          <path d="M165 6L179 20M186 28L201 43M202 6L188 20M180 28L165 43"/>
+        </g>
+      </symbol>
+
+      <symbol id="strix-symbol" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M8 8L26 26M38 38L56 56M56 8L38 26M26 38L8 56"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="STRIX — Início">
+        <svg viewBox="0 0 220 48" aria-hidden="true">
+          <use href="#strix-wordmark"></use>
+        </svg>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#categorias">Joias</a>
+        <a href="#categorias">Relógios</a>
+        <a href="#categorias">Acessórios</a>
+        <a href="#a-strix">A Strix</a>
+        <a href="#atendimento">Atendimento</a>
+      </nav>
+
+      <a
+        class="header-whatsapp"
+        href="#atendimento"
+        data-whatsapp
+        data-message="Olá, STRIX! Gostaria de conhecer a seleção da marca."
+      >
+        <span class="status-dot" aria-hidden="true"></span>
+        WhatsApp
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        data-menu-toggle
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Navegação móvel">
+        <a href="#categorias"><small>01</small> Joias</a>
+        <a href="#categorias"><small>02</small> Relógios</a>
+        <a href="#categorias"><small>03</small> Acessórios</a>
+        <a href="#a-strix"><small>04</small> A Strix</a>
+        <a href="#atendimento"><small>05</small> Atendimento</a>
+      </nav>
+
+      <a
+        class="button button-light"
+        href="#atendimento"
+        data-whatsapp
+        data-message="Olá! Gostaria de conversar com a STRIX."
+      >
+        Conversar com a STRIX
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-topline">
+          <span>STRIX / 001</span>
+          <span>INTERVALO</span>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Joias · Relógios · Acessórios</p>
+
+          <h1 id="hero-title">
+            Uma marca.
+            <em>Infinitas formas</em>
+            de expressão.
+          </h1>
+
+          <div class="hero-description">
+            <p>
+              Peças que traduzem personalidade em cada detalhe — escolhidas
+              para acompanhar diferentes histórias, estilos e momentos.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#selecao">
+              Conhecer a seleção
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <a
+              class="text-link text-link-light"
+              href="#atendimento"
+              data-whatsapp
+              data-message="Olá, STRIX! Gostaria de conversar e conhecer a seleção da marca."
+            >
+              Conversar com a STRIX
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1600&q=88"
+          alt="Imagem editorial temporária: joias em composição sofisticada"
+          width="1600"
+          height="2000"
+          fetchpriority="high"
+        >
+
+        <div class="hero-image-shade" aria-hidden="true"></div>
+
+        <svg class="hero-symbol" viewBox="0 0 64 64" aria-hidden="true">
+          <use href="#strix-symbol"></use>
+        </svg>
+
+        <div class="hero-caption">
+          <span>Imagem editorial temporária</span>
+          <span>01 / Detalhe</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="section categories" id="categorias" aria-labelledby="categories-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">
+            <span>01</span>
+            <span>Universo STRIX</span>
+          </div>
+
+          <div class="section-heading-grid">
+            <h2 id="categories-title">
+              Diferentes formas.<br>
+              <em>Uma mesma essência.</em>
+            </h2>
+
+            <p>
+              Três territórios de expressão, reunidos por uma mesma
+              sensibilidade: escolher com intenção e usar com identidade.
+            </p>
+          </div>
+        </header>
+
+        <div class="category-layout">
+          <a
+            class="category-main reveal"
+            href="#selecao"
+            data-category-link="joias"
+            aria-label="Explorar Joias"
+          >
+            <div class="category-image tall-image">
+              <img
+                src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1300&q=85"
+                alt="Imagem editorial temporária de colar sobre fundo neutro"
+                width="1200"
+                height="1500"
+                loading="lazy"
+              >
+              <span class="temporary-label">Imagem editorial temporária</span>
+            </div>
+
+            <div class="category-info">
+              <span>01</span>
+              <h3>Joias</h3>
+              <span class="category-link">Explorar categoria ↗</span>
+            </div>
+          </a>
+
+          <div class="category-side">
+            <a
+              class="category-block reveal"
+              href="#selecao"
+              data-category-link="relogios"
+              aria-label="Explorar Relógios"
+            >
+              <div class="category-image horizontal">
+                <img
+                  src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85"
+                  alt="Imagem editorial temporária de relógio"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                >
+                <span class="image-badge">Imagem temporária</span>
+              </div>
+
+              <div class="category-caption-small">
+                <span>02 / Relógios</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </a>
+
+            <a
+              class="accessory-block reveal"
+              href="#selecao"
+              data-category-link="acessorios"
+              aria-label="Explorar Acessórios"
+            >
+              <div class="accessory-copy">
+                <span class="mini-index">03 / Acessórios</span>
+                <h3>O detalhe que<br><em>muda tudo.</em></h3>
+                <span class="underlined-link">Explorar categoria ↗</span>
+              </div>
+
+              <div class="accessory-image">
+                <img
+                  src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85"
+                  alt="Imagem editorial temporária de acessório"
+                  width="900"
+                  height="1000"
+                  loading="lazy"
+                >
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELEÇÃO -->
+    <section class="selection section" id="selecao" aria-labelledby="selection-title">
+      <div class="container">
+        <header class="selection-header reveal">
+          <div>
+            <div class="section-kicker light">
+              <span>02</span>
+              <span>Seleção STRIX</span>
+            </div>
+
+            <h2 id="selection-title">
+              Peças para<br><em>expressar presença.</em>
+            </h2>
+          </div>
+
+          <div class="selection-intro">
+            <p>
+              Uma estrutura preparada para receber o catálogo oficial,
+              com consulta direta e informações antes da escolha.
+            </p>
+
+            <span class="catalog-status">
+              <i aria-hidden="true"></i>
+              Catálogo demonstrativo — aguardando produtos oficiais
+            </span>
+          </div>
+        </header>
+
+        <div class="catalog-toolbar">
+          <div class="filter-group" role="group" aria-label="Filtrar por categoria">
+            <button class="filter-button active" type="button" data-filter="todos" aria-pressed="true">
+              Todos
+            </button>
+            <button class="filter-button" type="button" data-filter="joias" aria-pressed="false">
+              Joias
+            </button>
+            <button class="filter-button" type="button" data-filter="relogios" aria-pressed="false">
+              Relógios
+            </button>
+            <button class="filter-button" type="button" data-filter="acessorios" aria-pressed="false">
+              Acessórios
+            </button>
+          </div>
+
+          <span id="catalog-count">06 Itens encontrados</span>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+
+        <div class="catalog-disclaimer">
+          <span aria-hidden="true">×</span>
+          <p>
+            Área demonstrativa. As imagens e os textos desta seleção são
+            placeholders e não representam produtos disponíveis da STRIX.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- IDENTIDADE -->
+    <section class="brand-story" id="a-strix" aria-labelledby="story-title">
+      <div class="story-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=85"
+          alt="Imagem editorial temporária: detalhe de joia"
+          width="1200"
+          height="1500"
+          loading="lazy"
+        >
+        <span>Imagem editorial temporária / 03</span>
+      </div>
+
+      <div class="story-content">
+        <div class="section-kicker light reveal">
+          <span>03</span>
+          <span>A STRIX</span>
+        </div>
+
+        <h2 class="reveal">
+          O essencial não pede atenção.
+          <em>Ele permanece.</em>
+        </h2>
+
+        <div class="story-text reveal">
+          <p>
+            A STRIX nasceu da ideia de que cada detalhe carrega uma história.
+            Mais do que joias, criamos uma experiência que une elegância,
+            personalidade e sofisticação.
+          </p>
+
+          <p>
+            Inspirada pela beleza da simplicidade e pelo valor dos momentos
+            especiais, a STRIX busca transformar acessórios em símbolos de
+            identidade, estilo e expressão.
+          </p>
+        </div>
+
+        <div class="story-signature reveal">
+          <span></span>
+          <p>Strix. Sua essência, em cada detalhe.</p>
+          <small>Assinatura provisória</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATENDIMENTO -->
+    <section class="service section" id="atendimento" aria-labelledby="service-title">
+      <div class="container service-layout">
+        <div class="service-heading reveal">
+          <div class="section-kicker">
+            <span>04</span>
+            <span>Atendimento</span>
+          </div>
+
+          <h2 id="service-title">
+            Escolher bem começa com uma <em>boa conversa.</em>
+          </h2>
+        </div>
+
+        <div class="service-content">
+          <p class="service-intro reveal">
+            Um canal direto para conhecer a seleção, esclarecer dúvidas
+            e receber informações antes da sua escolha.
+          </p>
+
+          <ol class="service-steps">
+            <li class="reveal">
+              <span>01</span>
+              <div>
+                <h3>Inicie a conversa</h3>
+                <p>Entre em contato pelo WhatsApp e conte o que você procura.</p>
+              </div>
+            </li>
+
+            <li class="reveal">
+              <span>02</span>
+              <div>
+                <h3>Consulte a seleção</h3>
+                <p>Compartilhe a categoria ou a peça que despertou seu interesse.</p>
+              </div>
+            </li>
+
+            <li class="reveal">
+              <span>03</span>
+              <div>
+                <h3>Tire suas dúvidas</h3>
+                <p>Receba as informações disponíveis antes de tomar sua decisão.</p>
+              </div>
+            </li>
+          </ol>
+
+          <a
+            class="text-link story-link reveal"
+            href="#atendimento"
+            data-whatsapp
+            data-message="Olá, STRIX! Gostaria de consultar a seleção."
+          >
+            Iniciar atendimento
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="closing" aria-labelledby="closing-title">
+      <img
+        class="closing-image"
+        src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1600&q=82"
+        alt=""
+        width="1600"
+        height="1100"
+        loading="lazy"
+        aria-hidden="true"
+      >
+
+      <div class="closing-overlay"></div>
+
+      <svg class="closing-symbol" viewBox="0 0 64 64" aria-hidden="true">
+        <use href="#strix-symbol"></use>
+      </svg>
+
+      <div class="closing-content">
+        <span>UM INTERVALO SÓ SEU</span>
+
+        <h2 id="closing-title">
+          Encontre sua<br>
+          <em>próxima escolha.</em>
+        </h2>
+
+        <p>Uma conversa pode ser o começo de algo que combina com você.</p>
+
+        <a
+          class="button button-light"
+          href="#atendimento"
+          data-whatsapp
+          data-message="Olá, STRIX! Gostaria de conhecer a seleção."
+        >
+          Falar com a STRIX
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo" aria-label="STRIX — Início">
+            <svg viewBox="0 0 220 48" aria-hidden="true">
+              <use href="#strix-wordmark"></use>
+            </svg>
+          </a>
+
+          <p>Sua essência, em cada detalhe.</p>
+        </div>
+
+        <div class="footer-column">
+          <h2>Navegação</h2>
+          <a href="#a-strix">A STRIX</a>
+          <a href="#selecao">Seleção</a>
+          <a href="#atendimento">Atendimento</a>
+        </div>
+
+        <div class="footer-column">
+          <h2>Categorias</h2>
+          <a href="#selecao" data-category-link="joias">Joias</a>
+          <a href="#selecao" data-category-link="relogios">Relógios</a>
+          <a href="#selecao" data-category-link="acessorios">Acessórios</a>
+        </div>
+
+        <div class="footer-contact">
+          <span class="footer-label">Atendimento</span>
+
+          <a
+            class="footer-whatsapp"
+            href="#atendimento"
+            data-whatsapp
+            data-message="Olá, STRIX! Gostaria de receber informações."
+          >
+            Conversar pelo WhatsApp
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <p class="footer-note">
+            O canal será ativado após a configuração do número comercial.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year"></span> STRIX. Todos os direitos reservados.</p>
+        <p>Joias · Relógios · Acessórios</p>
+        <p>Imagens editoriais temporárias.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Aviso enquanto o WhatsApp não estiver configurado -->
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Fechar aviso" data-dialog-close>
+      ×
+    </button>
+
+    <span class="dialog-index">STRIX / ATENDIMENTO</span>
+
+    <h2 id="dialog-title">O canal está quase pronto.</h2>
+
+    <p>
+      O número comercial do WhatsApp ainda não foi configurado.
+      Assim que ele for inserido, os botões direcionarão automaticamente
+      para a conversa.
+    </p>
+
+    <code>assets/js/config.js</code>
+  </dialog>
+
+  <noscript>
+    <div class="noscript-notice">
+      O conteúdo permanece disponível sem JavaScript. Habilite o JavaScript
+      para usar o menu móvel, os filtros e os avisos do WhatsApp.
+    </div>
+  </noscript>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
